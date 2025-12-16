@@ -1,0 +1,17 @@
+name: deploy-app
+on:
+  push:
+    branches:
+      - feature-deploy
+jobs:
+  STAGES:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout
+        uses: actions/checkout@v3
+      - name: setup-node
+        uses: actions/setup-node@v4
+      - name: build
+        run: npm install
+      - name: test
+        run: npm test
