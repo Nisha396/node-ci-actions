@@ -4,7 +4,8 @@ on:
   branches:
    - main
 jobs:
- SET UP:
+ SETUP:
+  runs-on: ubuntu-latest
   steps:
    - name: setup
      uses: actions/setup-python@v4
